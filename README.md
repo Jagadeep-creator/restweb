@@ -883,10 +883,17 @@ body {
 ```
 
 ## OUTPUT:
-![alt text](image.png)
-![alt text](image-1.png)
-![alt text](image-2.png)
-![alt text](image-3.png)
+<img width="777" height="402" alt="image" src="https://github.com/user-attachments/assets/17132426-1cc9-405b-adf9-3868444ebbaf" />
+
+<img width="782" height="392" alt="image" src="https://github.com/user-attachments/assets/dac92760-f75e-421f-8238-c58cff0bfc0e" />
+
+<img width="782" height="367" alt="image" src="https://github.com/user-attachments/assets/d1b3a591-1ee9-4235-a1e0-fadb3c41a8a9" />
+
+<img width="800" height="330" alt="image" src="https://github.com/user-attachments/assets/45150339-072d-44b8-bc8d-af3dbcba8d9d" />
+
+
+
+
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
